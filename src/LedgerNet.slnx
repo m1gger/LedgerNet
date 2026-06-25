@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="LedgerNet.Common/LedgerNet.Common.csproj" />
+  <Project Path="LedgerNet.Core/LedgerNet.Core.csproj" />
+  <Project Path="LedgerNet.Directory/LedgerNet.Directory.csproj" />
+  <Project Path="LedgerNet.Branch/LedgerNet.Branch.csproj" />
+  <Project Path="LedgerNet.Teller/LedgerNet.Teller.csproj" />
+  <Project Path="LedgerNet.Tests/LedgerNet.Tests.csproj" />
+</Solution>
